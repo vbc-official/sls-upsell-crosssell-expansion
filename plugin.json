@@ -1,0 +1,17 @@
+{
+  "name": "sls-upsell-crosssell-expansion",
+  "displayName": "Kịch bản bán thêm (Upsell) và bán chéo (Cross-sell) khách hàng cũ",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sls-upsell-crosssell-expansion",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kịch bản bán thêm (Upsell) và bán chéo (Cross-sell) khách hàng cũ - Xây dựng chiến lược và kịch bản bán thêm (nâng cấp gói/số lượng) và bán chéo | AI Skill Bán hàng B2B & CRM",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill sls-upsell-crosssell-expansion cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho sls-upsell-crosssell-expansion"
+  ]
+}
